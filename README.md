@@ -1,0 +1,2 @@
+# mytradingi
+trading intelligence ai
